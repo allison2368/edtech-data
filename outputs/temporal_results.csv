@@ -1,0 +1,5 @@
+model,cv_auc,test_auc,pr_auc,precision,recall
+logreg,0.793,0.745,0.668,0.646,0.624
+tree,0.755,0.724,0.651,0.597,0.674
+random_forest,0.789,0.76,0.715,0.647,0.641
+grad_boost,0.789,0.754,0.688,0.641,0.646
